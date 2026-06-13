@@ -2,47 +2,48 @@
 node_modules/
 .pnp
 .pnp.js
-.pnpm-store/
 
-# Builds
-dist/
-build/
+# Build outputs
 .next/
-.turbo/
 out/
+build/
+dist/
+lib/
+.eslintcache
+*.tsbuildinfo
 
-# Env
+# Environment variables
 .env
 .env.local
-.env.*.local
-!.env.example
+.env.development.local
+.env.test.local
+.env.production.local
 
-# Logs
-*.log
+# Debug logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 
 # OS
 .DS_Store
 Thumbs.db
 
-# Editor
-.vscode/
-.idea/
-*.swp
-*.swo
+# Turborepo
+.turbo/
+
+# Logs
+logs/
+*.log
+
+# Coverage
+coverage/
 
 # Testing
-coverage/
 .nyc_output/
-
-# Misc
-*.tsbuildinfo
-.cache/
-
-# Local data
-data/postgres/
-data/redis/
-data/minio/
